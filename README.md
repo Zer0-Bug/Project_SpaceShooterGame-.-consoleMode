@@ -152,6 +152,8 @@ ArcadeSpaceShooter_Console/
 ### 1. Repository Acquisition
 ```bash
 git clone https://github.com/Zer0-Bug/ArcadeSpaceShooter_Console.git
+```
+```bash
 cd ArcadeSpaceShooter_Console
 ```
 
